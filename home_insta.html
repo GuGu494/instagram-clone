@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram • Feed</title>
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/estilo.css">
+    
+</head>
+    <script src="https://unpkg.com/lucide@latest"></script>
+<body>
+    <main class="main-container">
+        <button id="toggle-dark" class="btn-tema"><i id="tema-icon" data-lucide="moon" style="color: var(--text-color);"></i></button>
+        <section class="feed">
+            <div class="stories-container">
+                <div class="story"><div class="circle">
+                    <img src="img/avatar1.jpg" style="width: 100%; border-radius: 50%; border: 2px solid white;">
+                </div><span>Seu story</span></div>
+                <div class="story"><div class="circle">
+                    <img src="img/usuario_1.jpg" style="width: 100%; border-radius: 50%; border: 2px solid white;">
+                </div><span>Irineu</span></div>
+                <div class="story"><div class="circle">
+                    <img src="img/usuario_2.jpg" style="width: 100%; border-radius: 50%; border: 2px solid white;">
+                </div><span>Wang</span></div>
+            </div>
+            <article class="post">
+                <header class="post-header">
+                    <img src="img/avatar1.jpg" alt="Avatar">
+                    <strong>Zeca</strong>
+                </header>
+                <div class="post-image">
+                    <img src="img/nir-himi-1WfegtbvNK8-unsplash.jpg" alt="Post">
+                </div>
+                <div class="post-footer">
+                    <div class="icons">
+                        <span>❤️</span><span>💬</span><span>✈️</span>
+                    </div>
+                    <p><strong>Zeca:</strong> Lindo!!</p>
+                </div>
+            </article>
+        </section>
+    </main>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
